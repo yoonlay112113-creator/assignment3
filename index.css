@@ -1,0 +1,138 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+.main .background{
+    background-color: rgb(227, 242, 249);
+    width: 100%;
+    height: 100vh;
+}
+.main .background .images{
+    display: flex;
+}
+.main .background .img1{
+    width: 15%;
+    height: 48vh;
+    margin-left: 22px;
+}
+.main .background .img2{
+    width: 15%;
+    height: 48vh;
+    margin-left: 80px;
+}
+.main .background .img3{
+    width: 15%;
+    height: 48vh;
+    margin-left: 80px;
+}
+.main .background .img4{
+    width: 15%;
+    height: 48vh;
+    margin-left: 80px;
+}
+.main .background .img5{
+    width: 15%;
+    height: 48vh;
+    margin-left: 80px;
+}
+.main .background .letter{
+    display: flex;
+}
+.main .background .letter .one{
+    margin-top: 20px;
+    margin-left: 30px;
+    font-size: 100px;
+    color: rgb(79, 144, 144);
+}
+.main .background .letter .two{
+    margin-top: 20px;
+    margin-left:17%;
+    font-size: 100px;
+    color: rgb(79, 144, 144);
+}
+.main .background .letter .three{
+    margin-top: 20px;
+    margin-left:17%;
+    font-size: 100px;
+    color: rgb(79, 144, 144);
+}
+.main .background .letter .four{
+    margin-top: 20px;
+    margin-left:17%;
+    font-size: 100px;
+    color: rgb(79, 144, 144);
+}
+.main .background .letter .five{
+    margin-top: 20px;
+    margin-left:17%;
+    font-size: 100px;
+    color: rgb(79, 144, 144);
+}
+.main .background .title{
+    display: flex;
+}
+.main .background .title .title1{
+    margin-top: 3%;
+    margin-left: 25px;
+    width: 15%;
+    margin-right: 8%;
+}
+.main .background .title .title2{
+    margin-top: 3%;
+    width: 15%;
+    margin-right: 9%;
+}
+.main .background .title .title3{
+    margin-top: 3%;
+    width: 15%;
+    margin-right: 8%;
+}
+.main .background .title .title4{
+    margin-top: 3%;
+    width: 15%;
+    margin-right: 8%;
+}
+.main .background .title .title5{
+    margin-top: 3%;
+    width: 15%;
+    margin-right: 5%;
+}
+.main .background .text{
+    display: flex;
+}
+.main .background .text .line1{
+    width: 17%;
+    height: 3%;
+    background-color: #9adfd2;
+    color: #9adfd2;
+    margin-top: 60px;
+    margin-left: 25px;
+}
+.main .background .text .line2{
+    width: 20%;
+    height: 3%;
+    background-color: #6ea99e;
+    color: #6ea99e;
+    margin-top: 60px;
+}
+.main .background .text .line3{
+    width: 20%;
+    height: 3%;
+    background-color: #5a978c; 
+    color: #5a978c;
+    margin-top: 60px;
+}
+.main .background .text .line4{
+    width: 20%;
+    height: 3%;
+    background-color: #3c7e72; 
+    color: #3c7e72;
+    margin-top: 60px;
+}
+.main .background .text .line5{
+    width: 20%;
+    height: 3%;
+    background-color: #225249; 
+    color:#225249 ;
+    margin-top: 60px;
+}
